@@ -1,0 +1,168 @@
+/* ==========================================================================
+   NS Design System — Colors & Type
+   ==========================================================================
+   業務系Webアプリ向けデザインシステム。
+   日本語UI中心・コントラスト強め・余白広めの落ち着いたトーン。
+   ブランド主色: オリーブ系 (#6c6004) — 赤ではない。
+   強調・警告: 赤 (#bd1c04) を使い分ける。
+   ========================================================================== */
+
+/* ---------- Web fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ========================================================================
+     COLORS — Surface (塗り)
+     ======================================================================== */
+  --surface-base: #ffffff;
+  --surface-primary: #6c6004;          /* オリーブ — メインCTA */
+  --surface-primary-hover: #957500;
+  --surface-primary-active: #6c6004;
+  --surface-secondary: #cdcac7;        /* 暖色寄りニュートラル */
+  --surface-secondary-hover: #e7e5e3;
+  --surface-secondary-active: #9a968e;
+  --surface-emphasis: #bd1c04;         /* 強調・警告 */
+  --surface-emphasis-hover: #fa4e33;
+  --surface-emphasis-active: #bd1c04;
+  --surface-subtle: #00000014;
+  --surface-subtle-hover: #0000000d;
+  --surface-subtle-active: #0000004d;
+  --surface-subtle-inverse: #ffffff21;
+  --surface-disabled: #f2f2f2;
+  --surface-disabled-strong: #e7e5e3;
+  --surface-info: #0d9aec;
+  --surface-success: #4fcb58;
+  --surface-caution: #eebb24;
+  --surface-danger: #e62305;
+
+  /* ========================================================================
+     COLORS — Background (地)
+     ======================================================================== */
+  --bg-base: #ffffff;
+  --bg-container: #fafafa;
+  --bg-container-inverse: #333333;
+  --bg-emphasis: #fff4f2;
+  --bg-info: #eaf7fe;
+  --bg-success: #f1fdef;
+  --bg-caution: #fbfaeb;
+  --bg-danger: #fedbd5;
+  --bg-scrim: #00000094;
+
+  /* ========================================================================
+     COLORS — Text
+     ======================================================================== */
+  --text-primary: #423926;             /* 本文 — 暖色寄りダーク */
+  --text-secondary: #957500;           /* 補助 — オリーブ系 */
+  --text-tertiary: #9a968e;
+  --text-disable: #9a968e;
+  --text-placeholder: #9a968e;
+  --text-emphasis: #bd1c04;
+  --text-link: #007cd7;
+  --text-info: #007cd7;
+  --text-success: #2aa847;
+  --text-caution: #975a16;
+  --text-danger: #c50e03;
+  --text-on-surface: #ffffff;
+  --text-on-surface-inverse: #423e30;
+  --text-primary-inverse: #ffffff;
+
+  /* ========================================================================
+     COLORS — Border
+     ======================================================================== */
+  --border-weak: #f2f2f2;
+  --border-basic: #957500;
+  --border-strong: #6c6004;
+  --border-emphasis: #bd1c04;
+  --border-disable: #e7e7e7;
+  --border-focus: #0464be;
+  --border-info: #0053a4;
+  --border-success: #007430;
+  --border-caution: #975a16;
+  --border-danger: #c50e03;
+
+  /* ========================================================================
+     COLORS — Icon
+     ======================================================================== */
+  --icon-primary: #6c6004;
+  --icon-primary-hover: #9a968e;
+  --icon-secondary: #9a968e;
+  --icon-tertiary: #9a968e;
+  --icon-disable: #cdcac7;
+  --icon-emphasis: #bd1c04;
+  --icon-info: #0464be;
+  --icon-success: #2aa847;
+  --icon-caution: #eebb24;
+  --icon-danger: #e62305;
+  --icon-on-surface: #ffffff;
+
+  /* ========================================================================
+     SPACING — 4 / 8 / 12 / 16 / 24 / 40
+     ======================================================================== */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-s: 12px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xxl: 40px;
+
+  /* ========================================================================
+     RADIUS — 4 / 6 / 8 / 16 / 999
+     ======================================================================== */
+  --radius-s: 4px;
+  --radius-basic: 6px;                  /* デフォルト (ボタン・入力) */
+  --radius-m: 8px;
+  --radius-l: 16px;                     /* カード */
+  --radius-full: 999px;
+
+  /* ========================================================================
+     ELEVATION — Lv.1 〜 Lv.5
+     ======================================================================== */
+  --elev-1: 0 1px 4px 1px #00000026, 0 1px 2px 0 #00000033;     /* カード default */
+  --elev-2: 0 2px 6px 2px #00000026, 0 1px 2px 0 #00000033;     /* カード hover, dropdown */
+  --elev-3: 0 3px 8px 3px #00000026, 1px 1px 3px 0 #00000033;   /* FAB, ナビウィンドウ */
+  --elev-4: 1px 4px 10px 4px #00000026, 0 2px 4px 0 #00000033;  /* Toast / Snackbar */
+  --elev-5: 2px 7px 16px 4px #00000026, 0 4px 6px 0 #00000033;  /* Modal / 高優先度 */
+
+  /* ========================================================================
+     TYPOGRAPHY — フォントファミリー
+     ======================================================================== */
+  --font-ja: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  --font-en: 'Poppins', system-ui, sans-serif;
+}
+
+/* ============================================================================
+   Type Scale — Mobile (12 / 14 / 16 px)
+   見出し系: line-height 1.0
+   本文系:   line-height 1.6
+   ============================================================================ */
+.t-label-s { font-size: 12px; font-weight: 700; line-height: 1; }
+.t-label-m { font-size: 14px; font-weight: 700; line-height: 1; }
+.t-label-l { font-size: 16px; font-weight: 700; line-height: 1; }
+.t-body-s  { font-size: 12px; font-weight: 400; line-height: 1.6; }
+.t-body-m  { font-size: 14px; font-weight: 400; line-height: 1.6; }
+.t-body-l  { font-size: 16px; font-weight: 400; line-height: 1.6; }
+
+/* ============================================================================
+   Semantic element defaults
+   業務系UIなので h1/h2 は控えめサイズに合わせる。詳細スケールは別途。
+   ============================================================================ */
+h1 { font-family: var(--font-ja); font-size: 20px; font-weight: 700; line-height: 1.4; color: var(--text-primary); }
+h2 { font-family: var(--font-ja); font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--text-primary); }
+h3 { font-family: var(--font-ja); font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--text-primary); }
+h4 { font-family: var(--font-ja); font-size: 14px; font-weight: 700; line-height: 1.4; color: var(--text-primary); }
+p  { font-family: var(--font-ja); font-size: 14px; font-weight: 400; line-height: 1.6; color: var(--text-primary); }
+small { font-size: 12px; line-height: 1.6; color: var(--text-tertiary); }
+a  { color: var(--text-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font-family: 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; background: var(--surface-disabled); padding: 1px 6px; border-radius: var(--radius-s); color: var(--text-primary); }
+
+/* ============================================================================
+   Base reset — shared with ns-design-system.md
+   ============================================================================ */
+.ns-reset, .ns-reset * { box-sizing: border-box; margin: 0; padding: 0; }
+.ns-reset {
+  font-family: var(--font-ja);
+  color: var(--text-primary);
+  background: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+}
